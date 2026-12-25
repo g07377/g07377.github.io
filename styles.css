@@ -159,3 +159,10 @@ a:hover>.ui-icon{transform:translate(3px,-3px)}
 :root{--gutter:16px}.header-inner{gap:12px}.header-inner .brand-name{max-width:128px}.language-control select{width:112px}.site-nav{gap:4px 12px}.feature-art,.feature-detail{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* LINE sticker collection */
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.hero-actions .button{margin-top:0;gap:16px}.button-secondary{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.stickers{padding-top:0}.sticker-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.sticker-card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--paper);text-decoration:none;min-width:0;transition:border-color var(--motion),background var(--motion)}.sticker-art{display:grid;place-items:center;aspect-ratio:1.15;background:var(--soft);padding:12px;border-bottom:1px solid var(--line)}.sticker-art img{width:min(100%,192px);height:auto}.sticker-detail{position:relative;display:flex;flex-direction:column;gap:8px;padding:20px 42px 20px 16px;flex:1}.sticker-detail .eyebrow{font-size:.75rem;color:var(--muted);text-transform:none;letter-spacing:.025em}.sticker-detail h3{font-size:1rem;font-weight:600;line-height:1.5;overflow-wrap:anywhere}.sticker-detail .ui-icon{position:absolute;right:14px;bottom:20px}.sticker-store{max-width:100%;gap:16px}.sticker-card:focus-visible{outline-offset:3px}
+@media(hover:hover){.sticker-card:hover{border-color:var(--ink);background:var(--soft)}.sticker-card:hover .ui-icon{transform:translate(3px,-3px)}}
+@media(max-width:1000px){.sticker-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:479px){.sticker-grid{gap:12px}.sticker-art{padding:8px}.sticker-detail{padding:12px 29px 14px 10px}.sticker-detail .ui-icon{right:8px;bottom:14px;width:1em;height:1em}.hero-actions .button{width:100%}.sticker-detail h3{font-size:.9rem}}
